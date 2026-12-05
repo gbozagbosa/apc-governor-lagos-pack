@@ -1,4 +1,22 @@
 {
+ "looks": [
+  [
+   "poster",
+   "Poster"
+  ],
+  [
+   "infographic",
+   "Infographic"
+  ],
+  [
+   "fullbleed",
+   "Full-bleed"
+  ],
+  [
+   "illustration",
+   "Illustration"
+  ]
+ ],
  "days": [
   {
    "day": 1,
