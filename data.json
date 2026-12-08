@@ -15,6 +15,10 @@
   [
    "illustration",
    "Illustration"
+  ],
+  [
+   "official",
+   "Official"
   ]
  ],
  "mediaNames": {
@@ -38,7 +42,8 @@
    "styles": [
     "infographic",
     "fullbleed",
-    "illustration"
+    "illustration",
+    "official"
    ],
    "kinds": [
     "car",
@@ -53,7 +58,8 @@
    "styles": [
     "infographic",
     "fullbleed",
-    "illustration"
+    "illustration",
+    "official"
    ],
    "kinds": [
     "car",
@@ -156,6 +162,13 @@
        "ha": 6,
        "yo": 6,
        "ig": 6
+      },
+      "official": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
       }
      }
     },
@@ -248,6 +261,13 @@
        "ha": 6,
        "yo": 5,
        "ig": 5
+      },
+      "official": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
       }
      }
     },
@@ -335,6 +355,13 @@
        "ig": 6
       },
       "illustration": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "official": {
        "en": 6,
        "pcm": 6,
        "ha": 6,
@@ -432,6 +459,13 @@
        "ha": 6,
        "yo": 6,
        "ig": 6
+      },
+      "official": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
       }
      }
     },
@@ -519,6 +553,13 @@
        "ig": 6
       },
       "illustration": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "official": {
        "en": 6,
        "pcm": 6,
        "ha": 6,
@@ -616,6 +657,13 @@
        "ha": 5,
        "yo": 5,
        "ig": 5
+      },
+      "official": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
       }
      }
     },
@@ -708,6 +756,13 @@
        "ha": 5,
        "yo": 5,
        "ig": 5
+      },
+      "official": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
       }
      }
     },
@@ -795,6 +850,13 @@
        "ig": 6
       },
       "illustration": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "official": {
        "en": 6,
        "pcm": 6,
        "ha": 6,
@@ -892,6 +954,13 @@
        "ha": 6,
        "yo": 6,
        "ig": 6
+      },
+      "official": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
       }
      }
     },
@@ -979,6 +1048,13 @@
        "ig": 6
       },
       "illustration": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "official": {
        "en": 6,
        "pcm": 6,
        "ha": 6,
@@ -1076,6 +1152,13 @@
        "ha": 6,
        "yo": 6,
        "ig": 6
+      },
+      "official": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
       }
      }
     },
@@ -1163,6 +1246,13 @@
        "ig": 6
       },
       "illustration": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "official": {
        "en": 6,
        "pcm": 6,
        "ha": 6,
@@ -1260,6 +1350,13 @@
        "ha": 5,
        "yo": 5,
        "ig": 5
+      },
+      "official": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
       }
      }
     }
@@ -1359,6 +1456,13 @@
        "ha": 5,
        "yo": 5,
        "ig": 5
+      },
+      "official": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
       }
      }
     },
@@ -1451,6 +1555,13 @@
        "ha": 6,
        "yo": 5,
        "ig": 6
+      },
+      "official": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
       }
      }
     },
@@ -1538,6 +1649,13 @@
        "ig": 6
       },
       "illustration": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "official": {
        "en": 6,
        "pcm": 6,
        "ha": 6,
@@ -1635,6 +1753,13 @@
        "ha": 5,
        "yo": 5,
        "ig": 5
+      },
+      "official": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
       }
      }
     },
@@ -1722,6 +1847,13 @@
        "ig": 6
       },
       "illustration": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "official": {
        "en": 6,
        "pcm": 6,
        "ha": 6,
@@ -1819,6 +1951,13 @@
        "ha": 6,
        "yo": 6,
        "ig": 6
+      },
+      "official": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
       }
      }
     },
@@ -1906,6 +2045,13 @@
        "ig": 6
       },
       "illustration": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "official": {
        "en": 6,
        "pcm": 6,
        "ha": 6,
@@ -2003,6 +2149,13 @@
        "ha": 6,
        "yo": 6,
        "ig": 6
+      },
+      "official": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
       }
      }
     },
@@ -2090,6 +2243,13 @@
        "ig": 6
       },
       "illustration": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "official": {
        "en": 6,
        "pcm": 6,
        "ha": 6,
@@ -2187,6 +2347,13 @@
        "ha": 5,
        "yo": 5,
        "ig": 5
+      },
+      "official": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
       }
      }
     },
@@ -2279,6 +2446,13 @@
        "ha": 5,
        "yo": 5,
        "ig": 5
+      },
+      "official": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
       }
      }
     },
@@ -2371,6 +2545,13 @@
        "ha": 6,
        "yo": 6,
        "ig": 6
+      },
+      "official": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
       }
      }
     },
@@ -2458,6 +2639,13 @@
        "ig": 6
       },
       "illustration": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "official": {
        "en": 6,
        "pcm": 6,
        "ha": 6,
