@@ -17,6 +17,50 @@
    "Illustration"
   ]
  ],
+ "mediaNames": {
+  "poster": {
+   "slide": "slide-{n}.jpg",
+   "pdf": "carousel.pdf",
+   "reel": "reel.mp4"
+  },
+  "default": {
+   "slide": "slide-{k}-{n}.jpg",
+   "pdf": "carousel-{k}.pdf",
+   "reel": "reel-{k}.mp4"
+  }
+ },
+ "hosts": [
+  {
+   "days": [
+    1
+   ],
+   "base": "https://gbozagbosa.github.io/apc-governor-lagos-pack-media/",
+   "styles": [
+    "infographic",
+    "fullbleed",
+    "illustration"
+   ],
+   "kinds": [
+    "car",
+    "reel"
+   ]
+  },
+  {
+   "days": [
+    2
+   ],
+   "base": "https://gbozagbosa.github.io/apc-governor-lagos-pack-media-d2/",
+   "styles": [
+    "infographic",
+    "fullbleed",
+    "illustration"
+   ],
+   "kinds": [
+    "car",
+    "reel"
+   ]
+  }
+ ],
  "days": [
   {
    "day": 1,
@@ -90,6 +134,29 @@
        "sms": "SAMPLE. Lagos LASHMA: Chọpụta atụmatụ ga-ekpuchi ezinụlọ gị niile. Kadri Obafemi Hamzat kwadoro ya.",
        "smsParts": 2
       }
+     },
+     "car": {
+      "infographic": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "fullbleed": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "illustration": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      }
      }
     },
     {
@@ -158,6 +225,29 @@
        "whatsapp": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\n*Ị chọrọ ịkụ ihe n'oge na-adịghị anya? Chọọ akara NASC tupu ị kwụọ ụgwọ mkpụrụ*\nNa Naịjirịa, ọ bụ naanị ndị na-ere ahịa debanyere aha nwere ike ire mkpụrụ. Akpa ọ bụla kwesịrị inwe akara NASC.\n\n1. Zụta n'aka onye na-ere nwere adreesị na-adịgide adịgide\n2. Gụọ akara NASC tupu ego agbanwee aka\n3. Debe akwụkwọ nnata ego ahụ\n\n✓ Gụọ akara NASC n'akpa ọ bụla ị zụrụ\n✕ Tụkwasị obi na mkpụrụ a na-ere site n'akpa meghere emeghe\n\nIsi mmalite: National Agricultural Seeds Council, reported by Voice of Nigeria (checked 2026-11-14); National Agricultural Seeds Council, reported by Nigerian Tribune (checked 2026-11-14)\n\nKadri Obafemi Hamzat, Candidate for Governor, Lagos State, kwadoro ozi a.\nSite na manifesto: “Sustain the Produce-for-Lagos offtake guarantee and the Bulk Food Company, so the Lagos plate stays full and affordable.” (The Lagos Promise 2027–2031, peeji 80)",
        "sms": "SAMPLE. Lagos Agriculture: Gụọ akara NASC n'akpa ọ bụla ị zụrụ. Kadri Obafemi Hamzat kwadoro ya.",
        "smsParts": 2
+      }
+     },
+     "car": {
+      "infographic": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "fullbleed": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "illustration": {
+       "en": 5,
+       "pcm": 5,
+       "ha": 6,
+       "yo": 5,
+       "ig": 5
       }
      }
     },
@@ -228,6 +318,29 @@
        "sms": "SAMPLE. Lagos Works: Debe ihe akaebe nke ego niile ị kwụrụ. Kadri Obafemi Hamzat kwadoro ya.",
        "smsParts": 2
       }
+     },
+     "car": {
+      "infographic": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "fullbleed": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "illustration": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      }
      }
     },
     {
@@ -296,6 +409,29 @@
        "whatsapp": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\n*Ahịa, ọdụ ụgbọ ala na olulu mmiri na Agege: ọrụ kansịl gị*\nKansịl Agege na-ahụ maka ahịa, ọdụ ụgbọ ala, okporo ụzọ obodo, olulu mmiri na unyi.\n\n1. Bute nsogbu obodo na sekretariat kansịl dị na Agege\n2. Kansịlọ wọọdụ gị bụ onye ọzọ ị nwere ike ịhụ\n3. Nata akwụkwọ nnata maka ụgwọ ọ bụla ị kwụrụ n'ebe ahụ\n\n✓ Kwụọ ụgwọ kansịl naanị mgbe i nwere ihe akaebe ịkwụ ụgwọ\n✕ Nye onye ọ bụla na-ekwu na ya na-anakọta ego maka kansịl ego\n\nIsi mmalite: Constitution of Nigeria 1999, Fourth Schedule (functions of a local government council) (checked 2026-11-14)\n\nKadri Obafemi Hamzat, Candidate for Governor, Lagos State, kwadoro ozi a.\nSite na manifesto: “Acknowledge every citizen’s complaint within 24 hours, provide an initial response within 7 days, and resolve routine matters within 30 days through the Citizens’ Hamzat Compact Voice.” (The Lagos Promise 2027–2031, peeji 48)",
        "sms": "SAMPLE. Agege LG: Kwụọ ụgwọ kansịl naanị mgbe i nwere ihe akaebe ịkwụ ụgwọ. Kadri Obafemi Hamzat kwadoro ya.",
        "smsParts": 2
+      }
+     },
+     "car": {
+      "infographic": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "fullbleed": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "illustration": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
       }
      }
     },
@@ -366,6 +502,29 @@
        "sms": "SAMPLE. Ajeromi-Ifelodun LG: Debanye aha n'oge. Echela ruo ụbọchị ikpeazụ. Kadri Obafemi Hamzat kwadoro ya.",
        "smsParts": 2
       }
+     },
+     "car": {
+      "infographic": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "fullbleed": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "illustration": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      }
      }
     },
     {
@@ -434,6 +593,29 @@
        "whatsapp": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\n*Ndị ahịa Alimosho: kwụọ ụgwọ ahịa naanị na akwụkwọ nnata kansịl*\nỌ bụ kansịl na-elekọta ahịa na ọdụ ụgbọ ala na Alimosho, ụgwọ ọ bụla nwekwara akwụkwọ nnata ya.\n\n1. Rịọ akwụkwọ nnata tupu ego ọ bụla ahapụ aka gị\n2. Chọọ aha Alimosho ma ọ bụ aha kansịl n'akwụkwọ nnata ahụ\n3. Debe ya ruo mgbe oge ụgwọ ahụ gwụrụ\n\n✓ Were akwụkwọ nnata dịka akụkụ nke ịkwụ ụgwọ\n✕ Kwụọ ụgwọ ahịa nye onye na-enweghị ike inye akwụkwọ nnata\n\nIsi mmalite: Constitution of Nigeria 1999, Fourth Schedule (functions of a local government council) (checked 2026-11-14)\n\nKadri Obafemi Hamzat, Candidate for Governor, Lagos State, kwadoro ozi a.\nSite na manifesto: “Confront the levies that fall hardest on petty traders and micro-enterprises.” (The Lagos Promise 2027–2031, peeji 132)",
        "sms": "SAMPLE. Alimosho LG: Were akwụkwọ nnata dịka akụkụ nke ịkwụ ụgwọ. Kadri Obafemi Hamzat kwadoro ya.",
        "smsParts": 2
+      }
+     },
+     "car": {
+      "infographic": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "fullbleed": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "illustration": {
+       "en": 5,
+       "pcm": 5,
+       "ha": 5,
+       "yo": 5,
+       "ig": 5
       }
      }
     },
@@ -504,6 +686,29 @@
        "sms": "SAMPLE. Amuwo-Odofin LG: Wepụ ihe ọ bụla gbochiri olulu mmiri dị n'akụkụ ụlọ gị. Kadri Obafemi Hamzat kwadoro ya.",
        "smsParts": 2
       }
+     },
+     "car": {
+      "infographic": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "fullbleed": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "illustration": {
+       "en": 5,
+       "pcm": 5,
+       "ha": 5,
+       "yo": 5,
+       "ig": 5
+      }
      }
     },
     {
@@ -572,6 +777,29 @@
        "whatsapp": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\n*Olulu n'okporo ụzọ ma ọ bụ okporo ụzọ gbara ọchịchịrị na Apapa? Kọọrọ kansịl*\nKansịl Apapa na-ahụ maka okporo ụzọ obodo, ọkụ okporo ụzọ na olulu mmiri.\n\n1. Dee kpọmkwem ebe nsogbu ahụ dị\n2. Kọọ ya n'onwe gị na sekretariat Apapa\n3. Ma ọ bụ gwa kansịlọ wọọdụ gị\n\n✓ Kpọọ aha ihe ama ama ndị mmadụ maara\n✕ Chee na onye ọzọ akọọla ya\n\nIsi mmalite: Constitution of Nigeria 1999, Fourth Schedule (functions of a local government council) (checked 2026-11-14)\n\nKadri Obafemi Hamzat, Candidate for Governor, Lagos State, kwadoro ozi a.\nSite na manifesto: “Acknowledge every citizen’s complaint within 24 hours, provide an initial response within 7 days, and resolve routine matters within 30 days through the Citizens’ Hamzat Compact Voice.” (The Lagos Promise 2027–2031, peeji 48)",
        "sms": "SAMPLE. Apapa LG: Kpọọ aha ihe ama ama ndị mmadụ maara. Kadri Obafemi Hamzat kwadoro ya.",
        "smsParts": 2
+      }
+     },
+     "car": {
+      "infographic": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "fullbleed": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "illustration": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
       }
      }
     },
@@ -642,6 +870,29 @@
        "sms": "SAMPLE. Badagry LG: Chekwaa kaadị ọgwụ mgbochi dịka asambodo ọmụmụ. Kadri Obafemi Hamzat kwadoro ya.",
        "smsParts": 2
       }
+     },
+     "car": {
+      "infographic": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "fullbleed": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "illustration": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      }
      }
     },
     {
@@ -710,6 +961,29 @@
        "whatsapp": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\n*Epe: nata nọmba ụlọ gị nke gọọmentị n'aka kansịl*\nKansịl Epe na-enye aha okporo ụzọ na nọmba ụlọ.\n\n1. Gaa n'ọfịs kansịl dị na Epe\n2. Jụọ ndị ọrụ aha okporo ụzọ gị na nọmba ụlọ gị\n3. Kpọgide nọmba kansịl nyere gị n'ọnụ ụzọ ama\n\n✓ Gosipụta nọmba gọọmentị ebe ndị mmadụ ga-ahụ ya\n✕ Mepụta nọmba ụlọ nke gị n'onwe gị\n\nIsi mmalite: Constitution of Nigeria 1999, Fourth Schedule (functions of a local government council) (checked 2026-11-14)\n\nKadri Obafemi Hamzat, Candidate for Governor, Lagos State, kwadoro ozi a.",
        "sms": "SAMPLE. Epe LG: Gosipụta nọmba gọọmentị ebe ndị mmadụ ga-ahụ ya. Kadri Obafemi Hamzat kwadoro ya.",
        "smsParts": 2
+      }
+     },
+     "car": {
+      "infographic": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "fullbleed": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "illustration": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
       }
      }
     },
@@ -780,6 +1054,29 @@
        "sms": "SAMPLE. Eti-Osa LG: Debe akwụkwọ nnata kansịl ọ bụla e nyere gị. Kadri Obafemi Hamzat kwadoro ya.",
        "smsParts": 2
       }
+     },
+     "car": {
+      "infographic": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "fullbleed": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "illustration": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      }
      }
     },
     {
@@ -849,6 +1146,29 @@
        "sms": "SAMPLE. Ibeju-Lekki LG: Mee ndebanye aha n'oge, tupu nwata eruo afọ 5. Kadri Obafemi Hamzat kwadoro ya.",
        "smsParts": 2
       }
+     },
+     "car": {
+      "infographic": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "fullbleed": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "illustration": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      }
      }
     },
     {
@@ -917,6 +1237,29 @@
        "whatsapp": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\n*Ifako-Ijaiye: enweghị akwụkwọ nnata kansịl, enweghị ụgwọ ahịa*\nKansịl Ifako-Ijaiye na-anakọta ụgwọ n'ahịa na ọdụ ụgbọ ala ya, ya na akwụkwọ nnata maka nke ọ bụla.\n\n1. Nata akwụkwọ nnata mbụ, wee kwụọ ụgwọ\n2. Hụ na aha kansịl dị na ya\n3. Debe ya ruo mgbe oge ahụ gwụrụ\n\n✓ Chere ka e nye gị akwụkwọ nnata tupu ị pụọ\n✕ Nye ego mgbe a na-enyeghị gị akwụkwọ nnata kansịl\n\nIsi mmalite: Constitution of Nigeria 1999, Fourth Schedule (functions of a local government council) (checked 2026-11-14)\n\nKadri Obafemi Hamzat, Candidate for Governor, Lagos State, kwadoro ozi a.\nSite na manifesto: “Harmonise levies, taxes and fees paid by small businesses.” (The Lagos Promise 2027–2031, peeji 168)",
        "sms": "SAMPLE. Ifako-Ijaiye LG: Chere ka e nye gị akwụkwọ nnata tupu ị pụọ. Kadri Obafemi Hamzat kwadoro ya.",
        "smsParts": 2
+      }
+     },
+     "car": {
+      "infographic": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "fullbleed": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "illustration": {
+       "en": 5,
+       "pcm": 5,
+       "ha": 5,
+       "yo": 5,
+       "ig": 5
       }
      }
     }
@@ -994,6 +1337,29 @@
        "sms": "SAMPLE. Lagos Water: Kpuchie ihe ọ bụla nwere mmiri ọṅụṅụ. Kadri Obafemi Hamzat kwadoro ya.",
        "smsParts": 2
       }
+     },
+     "car": {
+      "infographic": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "fullbleed": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "illustration": {
+       "en": 5,
+       "pcm": 5,
+       "ha": 5,
+       "yo": 5,
+       "ig": 5
+      }
      }
     },
     {
@@ -1062,6 +1428,29 @@
        "whatsapp": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\n*Ndị nne na nna na Lagos: afọ itoolu n'ụlọ akwụkwọ, ruo JSS 3*\nNwata ọ bụla na Lagos kwesịrị imecha praịmarị na sekọndrị nta. Nke ahụ bụ afọ itoolu, iwu tinyekwara ọrụ ahụ n'aka ndị nne na nna.\n\n1. Chọta oghere maka nwa gị n'ụlọ akwụkwọ praịmarị\n2. Zipụ ya n'ụlọ akwụkwọ kwa ụbọchị\n3. Mee ka ọ nọrọ ebe ahụ ruo njedebe JSS 3\n\n✓ Mee atụmatụ maka afọ itoolu niile, ruo JSS 3\n✕ Mee ka nwata kwesịrị ịnọ n'ụlọ akwụkwọ rụọ ọrụ ma ọ bụ zụọ ahịa\n\nIsi mmalite: Compulsory, Free Universal Basic Education Act 2004, reported by Daily Trust (checked 2026-11-14)\n\nKadri Obafemi Hamzat, Candidate for Governor, Lagos State, kwadoro ozi a.\nSite na manifesto: “Guarantee every child in every division a fair start, whatever his or her parents income, language or ability.” (The Lagos Promise 2027–2031, peeji 39)",
        "sms": "SAMPLE. Lagos Education: Mee atụmatụ maka afọ itoolu niile, ruo JSS 3. Kadri Obafemi Hamzat kwadoro ya.",
        "smsParts": 2
+      }
+     },
+     "car": {
+      "infographic": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "fullbleed": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "illustration": {
+       "en": 5,
+       "pcm": 5,
+       "ha": 6,
+       "yo": 5,
+       "ig": 6
       }
      }
     },
@@ -1132,6 +1521,29 @@
        "sms": "SAMPLE. Lagos Local government: Debe akwụkwọ nnata gọọmentị ọ bụla. Kadri Obafemi Hamzat kwadoro ya.",
        "smsParts": 2
       }
+     },
+     "car": {
+      "infographic": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "fullbleed": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "illustration": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      }
      }
     },
     {
@@ -1200,6 +1612,29 @@
        "whatsapp": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\n*Ikeja: gọta abụghị ebe a na-atụfu unyi*\nUnyi Ikeja kwesịrị ịdị n'akpa e kechiri, wee gaa n'ebe a kwadoro.\n\n1. Kechie unyi gị n'akpa\n2. Buru ya gaa n'ebe kansịl kwadoro\n3. Lekọta gọta dị n'èzí ọnụ ụzọ ama gị\n\n✓ Mee ka gọta dị n'èzí ọnụ ụzọ ama gị meghee\n✕ Tụfuo unyi na gọta\n\nIsi mmalite: Nigeria Centre for Disease Control, official Telegram channel (cholera advisory) (checked 2026-11-14); Constitution of Nigeria 1999, Fourth Schedule (functions of a local government council) (checked 2026-11-14)\n\nKadri Obafemi Hamzat, Candidate for Governor, Lagos State, kwadoro ozi a.\nSite na manifesto: “Sustain the primary and secondary drainage programme and the Emergency Flood Abatement Gang (EFAG).” (The Lagos Promise 2027–2031, peeji 67)",
        "sms": "SAMPLE. Ikeja LG: Mee ka gọta dị n'èzí ọnụ ụzọ ama gị meghee. Kadri Obafemi Hamzat kwadoro ya.",
        "smsParts": 2
+      }
+     },
+     "car": {
+      "infographic": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "fullbleed": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "illustration": {
+       "en": 5,
+       "pcm": 5,
+       "ha": 5,
+       "yo": 5,
+       "ig": 5
       }
      }
     },
@@ -1270,6 +1705,29 @@
        "sms": "SAMPLE. Ikorodu LG: Kwuo okporo ụzọ ọ bụ, gosikwa ihe ama ama. Kadri Obafemi Hamzat kwadoro ya.",
        "smsParts": 2
       }
+     },
+     "car": {
+      "infographic": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "fullbleed": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "illustration": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      }
      }
     },
     {
@@ -1338,6 +1796,29 @@
        "whatsapp": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\n*Kosofe: bu kaadị ọgwụ mgbochi nwa gị oge ọ bụla ị gara*\nA na-agba ụmụaka ọgwụ mgbochi mgbe niile n'efu n'ụlọ ọgwụ gọọmentị dị na Kosofe.\n\n1. Họrọ ụlọ ọgwụ gọọmentị ọ bụla na Kosofe\n2. Bute kaadị ọgwụ mgbochi oge ọ bụla\n3. Laghachi n'ụbọchị ọ bụla ụlọ ọgwụ dere na kaadị\n\n✓ Chekwaa kaadị nke ọma n'etiti nleta\n✕ Hapụ ọgwụ n'ihi na nwa gị adịghị arịa ọrịa\n\nIsi mmalite: NPHCDA Executive Director, reported by Peoples Gazette (NAN) (checked 2026-11-14); Constitution of Nigeria 1999, Fourth Schedule (functions of a local government council) (checked 2026-11-14)\n\nKadri Obafemi Hamzat, Candidate for Governor, Lagos State, kwadoro ozi a.\nSite na manifesto: “increase the total number of flagship Primary Health Care Centres (PHC) to 120 by 2031…” (The Lagos Promise 2027–2031, peeji 33)",
        "sms": "SAMPLE. Kosofe LG: Chekwaa kaadị nke ọma n'etiti nleta. Kadri Obafemi Hamzat kwadoro ya.",
        "smsParts": 2
+      }
+     },
+     "car": {
+      "infographic": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "fullbleed": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "illustration": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
       }
      }
     },
@@ -1408,6 +1889,29 @@
        "sms": "SAMPLE. Lagos Island LG: Mee ka nọmba gọọmentị dị mfe ịhụ. Kadri Obafemi Hamzat kwadoro ya.",
        "smsParts": 2
       }
+     },
+     "car": {
+      "infographic": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "fullbleed": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "illustration": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      }
      }
     },
     {
@@ -1476,6 +1980,29 @@
        "whatsapp": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\n*Ọchịchị ime obodo Lagos Mainland: onye ị ga-ahụ maka ọrụ obodo*\nỌchịchị ime obodo Lagos Mainland na-ahụ maka ahịa, ọdụ ụgbọ ala, okporo ụzọ obodo, olulu mmiri na unyi.\n\n1. Sekretariat Lagos Mainland bụ ebe a na-eme mkpesa obodo\n2. Kansịlọ wọọdụ gị nọkwa ebe ahụ ịge ntị\n3. Rịọ ihe akaebe ịkwụ ụgwọ maka ụgwọ kansịl ọ bụla\n\n✓ Debe akwụkwọ nnata kansịl ọ bụla\n✕ Nye ndị anaghị enye akwụkwọ nnata kansịl ego\n\nIsi mmalite: Constitution of Nigeria 1999, Fourth Schedule (functions of a local government council) (checked 2026-11-14)\n\nKadri Obafemi Hamzat, Candidate for Governor, Lagos State, kwadoro ozi a.\nSite na manifesto: “Acknowledge every citizen’s complaint within 24 hours, provide an initial response within 7 days, and resolve routine matters within 30 days through the Citizens’ Hamzat Compact Voice.” (The Lagos Promise 2027–2031, peeji 48)",
        "sms": "SAMPLE. Lagos Mainland LG: Debe akwụkwọ nnata kansịl ọ bụla. Kadri Obafemi Hamzat kwadoro ya.",
        "smsParts": 2
+      }
+     },
+     "car": {
+      "infographic": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "fullbleed": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "illustration": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
       }
      }
     },
@@ -1546,6 +2073,29 @@
        "sms": "SAMPLE. Mushin LG: Tinye ọmụmụ ahụ n'ndekọ gọọmentị n'oge. Kadri Obafemi Hamzat kwadoro ya.",
        "smsParts": 2
       }
+     },
+     "car": {
+      "infographic": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "fullbleed": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "illustration": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      }
      }
     },
     {
@@ -1614,6 +2164,29 @@
        "whatsapp": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\n*Ahịa ma ọ bụ ọdụ ụgbọ ala na Ojo? Rịọ akwụkwọ nnata kansịl*\nỌ bụ kansịl na-elekọta ahịa na ọdụ ụgbọ ala Ojo. Ụgwọ ọ bụla a kwụrụ ebe ahụ chọrọ akwụkwọ nnata.\n\n1. Tupu ị kwụọ ụgwọ, gwa ha na ị chọrọ akwụkwọ nnata\n2. Kwado na akwụkwọ nnata ahụ kpọrọ aha kansịl\n3. Chekwaa ya nke ọma n'oge ụgwọ ahụ niile\n\n✓ Mee ka akwụkwọ nnata bụrụ ajụjụ mbụ gị\n✕ Kwụọ ụgwọ ọdụ ma ọ bụ ahịa na-enweghị akwụkwọ nnata\n\nIsi mmalite: Constitution of Nigeria 1999, Fourth Schedule (functions of a local government council) (checked 2026-11-14)\n\nKadri Obafemi Hamzat, Candidate for Governor, Lagos State, kwadoro ozi a.\nSite na manifesto: “Modernize market infrastructure, sanitation and safety.” (The Lagos Promise 2027–2031, peeji 132)",
        "sms": "SAMPLE. Ojo LG: Mee ka akwụkwọ nnata bụrụ ajụjụ mbụ gị. Kadri Obafemi Hamzat kwadoro ya.",
        "smsParts": 2
+      }
+     },
+     "car": {
+      "infographic": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "fullbleed": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "illustration": {
+       "en": 5,
+       "pcm": 5,
+       "ha": 5,
+       "yo": 5,
+       "ig": 5
       }
      }
     },
@@ -1684,6 +2257,29 @@
        "sms": "SAMPLE. Oshodi-Isolo LG: Mee ka akụkụ olulu mmiri nke gị na-asọ. Kadri Obafemi Hamzat kwadoro ya.",
        "smsParts": 2
       }
+     },
+     "car": {
+      "infographic": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "fullbleed": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "illustration": {
+       "en": 5,
+       "pcm": 5,
+       "ha": 5,
+       "yo": 5,
+       "ig": 5
+      }
      }
     },
     {
@@ -1753,6 +2349,29 @@
        "sms": "SAMPLE. Shomolu LG: Kwuo kpọmkwem ebe nsogbu ahụ dị. Kadri Obafemi Hamzat kwadoro ya.",
        "smsParts": 2
       }
+     },
+     "car": {
+      "infographic": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "fullbleed": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "illustration": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      }
      }
     },
     {
@@ -1821,6 +2440,29 @@
        "whatsapp": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\n*Ndị nne na nna na Surulere: ọ dịghị ego maka ọgwụ mgbochi nwa gị a na-agba mgbe niile*\nỌgwụ mgbochi nwata a na-agba mgbe niile adịghị ego n'ụlọ ọgwụ gọọmentị nke Surulere.\n\n1. Gaa n'ụlọ ọgwụ gọọmentị kacha nso\n2. Bu kaadị ọgwụ mgbochi oge ọ bụla ị gara\n3. Laghachi n'ụbọchị ndị dị na kaadị ahụ\n\n✓ Chekwaa kaadị ahụ n'ebe kpọrọ nkụ, dị nchebe n'ụlọ\n✕ Hapụ ọgwụ n'ihi na nwata yiri ka ahụ dị ya mma\n\nIsi mmalite: NPHCDA Executive Director, reported by Peoples Gazette (NAN) (checked 2026-11-14); Constitution of Nigeria 1999, Fourth Schedule (functions of a local government council) (checked 2026-11-14)\n\nKadri Obafemi Hamzat, Candidate for Governor, Lagos State, kwadoro ozi a.\nSite na manifesto: “increase the total number of flagship Primary Health Care Centres (PHC) to 120 by 2031…” (The Lagos Promise 2027–2031, peeji 33)",
        "sms": "SAMPLE. Surulere LG: Chekwaa kaadị ahụ n'ebe kpọrọ nkụ, dị nchebe n'ụlọ. Kadri Obafemi Hamzat kwadoro ya.",
        "smsParts": 2
+      }
+     },
+     "car": {
+      "infographic": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "fullbleed": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
+      },
+      "illustration": {
+       "en": 6,
+       "pcm": 6,
+       "ha": 6,
+       "yo": 6,
+       "ig": 6
       }
      }
     }

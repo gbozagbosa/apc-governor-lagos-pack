@@ -269,6 +269,14 @@ function drawWall() {
 <span class="thumb" style="background-image:url(f/d${st.d}/s-${st.l}-${st.k}.jpg);background-size:100% ${it.length * 100}%;background-position:0 ${it.length > 1 ? 100 * i / (it.length - 1) : 0}%"></span><span class="tick">Posted</span>
 <span class="cap"><span class="num">${i + 1}</span><span class="who">${esc(x.body)}</span></span></button>`).join('');
 }
+// Where a carousel or reel lives and what it is called comes from data.json (mediaNames, hosts, x.car).
+function hostFor(day, style, kind) { const h = (D.hosts || []).find(r => (!r.days || r.days.includes(+day)) && (!r.styles || r.styles.includes(style)) && (!r.kinds || r.kinds.includes(kind))); return h ? h.base : ''; }
+function media(x, kind) {
+  const names = (D.mediaNames || {})[st.k] || (D.mediaNames || {}).default || { slide: 'slide-{n}.jpg', pdf: 'carousel.pdf', reel: 'reel.mp4' };
+  const dir = `${hostFor(st.d, st.k, kind)}f/d${st.d}/${x.slug}/${st.l}/`, fill = s => s.replace('{k}', st.k);
+  const n = (((x.car || {})[st.k] || {})[st.l]) || 6;
+  return { n, slide: k => dir + fill(names.slide).replace('{n}', k), pdf: dir + fill(names.pdf), reel: dir + fill(names.reel) };
+}
 function drawPanel() {
   const it = day().items; $('#panel').style.visibility = it.length ? '' : 'hidden'; if (!it.length) { closePanel(); hash(); return; }
   st.i = Math.max(0, Math.min(st.i, it.length - 1)); const x = it[st.i], w = x.langs[st.l];
@@ -278,9 +286,10 @@ function drawPanel() {
   if (st.f === 'reel' && !x.reel) st.f = 'pic'; seg($('#fmts'), fmtsFor(x), st.f, v => { st.f = v; drawPanel(); });
   $('#sizes').hidden = st.f !== 'pic'; seg($('#sizes'), SIZES, st.z, v => { st.z = v; drawPanel(); });
   if (st.f === 'pic') { $('#shot').innerHTML = `<img src="${src}" alt="${esc(w.headline)}">`; $('#pOpen').href = src; $('#pOpen').textContent = 'Open picture to save'; $('#fmtNote').textContent = fb ? fb : ''; }
-  else if (st.f === 'car') { $('#shot').innerHTML = `<div class="slides">${[1,2,3,4,5,6].map(n => `<a href="${base}slide-${n}.jpg" target="_blank" rel="noopener"><img loading="lazy" src="${base}slide-${n}.jpg" alt="Slide ${n}"><span>${n}/6</span></a>`).join('')}</div>`;
-    $('#pOpen').href = base + 'carousel.pdf'; $('#pOpen').textContent = 'Open carousel PDF'; $('#fmtNote').textContent = 'Swipe the slides. Tap a slide to open and save it. Post all 6 in order. Carousels use the Poster look.'; }
-  else { $('#shot').innerHTML = `<video controls playsinline preload="metadata" src="${base}reel.mp4"></video>`; $('#pOpen').href = base + 'reel.mp4'; $('#pOpen').textContent = 'Open video to save'; $('#fmtNote').textContent = '15 seconds with the campaign theme tune. For Reels, TikTok, Shorts and WhatsApp Status. Reels use the Poster look.'; }
+  else if (st.f === 'car') { const m = media(x, 'car'), n = m.n;
+    $('#shot').innerHTML = `<div class="slides">${Array.from({ length: n }, (_, i) => i + 1).map(k => `<a href="${m.slide(k)}" target="_blank" rel="noopener"><img loading="lazy" src="${m.slide(k)}" alt="Slide ${k}"><span>${k}/${n}</span></a>`).join('')}</div>`;
+    $('#pOpen').href = m.pdf; $('#pOpen').textContent = 'Open carousel PDF'; $('#fmtNote').textContent = `Swipe the slides. Tap a slide to open and save it. Post all ${n} in order.`; }
+  else { const m = media(x, 'reel'); $('#shot').innerHTML = `<video controls playsinline preload="metadata" src="${m.reel}"></video>`; $('#pOpen').href = m.reel; $('#pOpen').textContent = 'Open video to save'; $('#fmtNote').textContent = '15 seconds with the campaign theme tune. For Reels, TikTok, Shorts and WhatsApp Status.'; }
   $('#pHead').textContent = w.headline;
   $('#pQuote').innerHTML = w.quote ? `“${esc(w.quote)}”<small>${esc(w.cite)}</small>` : ''; $('#pQuote').hidden = !w.quote;
   const on = !!posted[pkey(x)]; $('#pMark').setAttribute('aria-pressed', on); $('#pMark').textContent = on ? '✓ Posted' : 'Mark posted';
